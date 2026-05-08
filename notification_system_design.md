@@ -1,6 +1,6 @@
 # Notification System Design Document
 
-## Stage 1 â€” REST API Design & Real-Time Mechanism
+## Stage 1 ” REST API Design & Real-Time Mechanism
 
 ### REST API Endpoints
 
